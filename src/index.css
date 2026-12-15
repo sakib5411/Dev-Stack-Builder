@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+/* Shared brand gradient (orange -> pink -> violet): change this single value to re-theme the whole UI */
+:root {
+  --gradient-brand: linear-gradient(100deg, #f97316 0%, #ec4899 50%, #8b5cf6 100%);
+}
+
+@utility bg-brand {
+  background-image: var(--gradient-brand);
+}
+
+@utility text-brand {
+  background-image: var(--gradient-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
