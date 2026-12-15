@@ -3,46 +3,43 @@ import bannerStack from '../assets/banner-stack.png';
 
 export const Banner: React.FC = () => {
   return (
-    <section id="home" className="relative py-16 md:py-24 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
+    <section id="home" className="relative py-14 md:py-20 lg:py-24 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12 items-center">
           {/* Left Text */}
           <div className="space-y-6 text-center md:text-left">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-slate-900 tracking-tight leading-[1.12]">
               Build Your Ideal <br />
-              <span className="bg-gradient-to-r from-orange-500 via-pink-500 to-purple-600 bg-clip-text text-transparent">
-                Development Stack
-              </span>
+              <span className="text-brand">Development Stack</span>
             </h1>
-            <p className="text-base sm:text-lg text-slate-600 max-w-lg mx-auto md:mx-0 leading-relaxed">
+            <p className="text-base sm:text-lg text-slate-500 max-w-lg mx-auto md:mx-0 leading-relaxed">
               Explore frontend, backend, database, and tooling options, compare them side by side, and put together the stack that fits your next project.
             </p>
-            
-            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
+
+            <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5 pt-1">
               <a
                 href="#technologies"
-                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-orange-500 via-pink-500 to-purple-600 text-white font-semibold shadow-lg shadow-pink-500/25 hover:opacity-95 transition-all text-center"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl bg-brand text-white text-sm font-semibold shadow-lg shadow-pink-500/20 hover:opacity-90 transition-all text-center"
               >
                 Explore Technologies
               </a>
-              <button className="w-full sm:w-auto px-6 py-3 rounded-xl border border-slate-300 text-slate-700 font-semibold hover:bg-slate-50 transition-all">
+              <a
+                href="#technologies"
+                className="w-full sm:w-auto px-6 py-3 rounded-xl border border-slate-200 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50 hover:border-slate-300 transition-all text-center"
+              >
                 Learn More
-              </button>
+              </a>
             </div>
           </div>
 
-          {/* Right Image/Graphic */}
-          <div className="relative flex justify-center items-center">
-            <div className="relative w-full max-w-md aspect-square rounded-3xl bg-gradient-to-tr from-orange-100 via-pink-100 to-purple-100 p-8 flex items-center justify-center shadow-inner">
-              <img
-                src={bannerStack} alt="Banner Stack"
-                
-                className="w-full h-auto object-contain drop-shadow-xl hover:scale-105 transition-transform duration-500"
-              />
-            </div>
+          {/* Right Banner Illustration */}
+          <div className="relative flex justify-center md:justify-end items-center">
+            <img
+              src={bannerStack}
+              alt="Layered 3D development stack illustration"
+              className="w-full max-w-md lg:max-w-[480px] h-auto object-contain hover:scale-[1.02] transition-transform duration-500"
+            />
           </div>
-
         </div>
       </div>
     </section>
